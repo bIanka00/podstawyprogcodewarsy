@@ -1,1 +1,1 @@
-# podstawyprogcodewarsy
+# podstawy_programowaniaCodewars
